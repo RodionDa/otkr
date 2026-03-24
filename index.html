@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Приглашение на свадьбу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="paper">
+    <header class="hero">
+      <h1 class="names">Илья <span class="ampersand">&amp;</span> Екатерина</h1>
+      <p class="tagline">разделите с нами самый важный день</p>
+    </header>
+
+    <section class="details" aria-label="Дата и место">
+      <div class="detail-card">
+        <span class="label">Дата</span>
+        <time datetime="2026-06-14">25 апреля 2026</time>
+      </div>
+      <div class="detail-card">
+        <span class="label">Время</span>
+        <p>13:40</p>
+      </div>
+      <div class="detail-card detail-card--wide">
+        <span class="label">Место</span>
+        <p>Переулок Университетский, 48<br />Ростов-на-Дону</p>
+      </div>
+    </section>
+
+    <section class="photos" aria-label="Фотографии">
+      <figure class="photo-frame">
+        <img
+          src="катя.jpg"
+          alt="Екатерина"
+          width="600"
+          height="800"
+          loading="lazy"
+        />
+        <figcaption>Екатерина</figcaption>
+      </figure>
+      <figure class="photo-frame">
+        <img
+          src="илья.jpg"
+          alt="Илья"
+          width="600"
+          height="800"
+          loading="lazy"
+        />
+        <figcaption>Илья</figcaption>
+      </figure>
+    </section>
+
+    <footer class="footer">
+      <p>Будем счастливы видеть вас рядом</p>
+    </footer>
+  </div>
+</body>
+</html>
